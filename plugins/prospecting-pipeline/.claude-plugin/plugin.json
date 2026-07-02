@@ -1,0 +1,15 @@
+{
+  "name": "prospecting-pipeline",
+  "version": "0.2.0",
+  "description": "End-to-end real-estate prospecting pipeline for The Carroll Group: turns a CRS export into an IDI skip-trace request, then into classified, deduped, CRM-ready import files for HubSpot and the Enzo dialer, orchestrated over shared Google Drive folders with Gmail and HubSpot.",
+  "author": {
+    "name": "The Carroll Group"
+  },
+  "keywords": [
+    "real-estate",
+    "prospecting",
+    "skip-tracing",
+    "hubspot",
+    "crs"
+  ]
+}

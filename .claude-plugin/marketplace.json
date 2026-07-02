@@ -1,0 +1,16 @@
+{
+  "name": "carroll-group-plugins",
+  "owner": {
+    "name": "The Carroll Group",
+    "email": "jackson@carrollgroupnash.com"
+  },
+  "description": "The Carroll Group's internal Claude plugins.",
+  "plugins": [
+    {
+      "name": "prospecting-pipeline",
+      "source": "./plugins/prospecting-pipeline",
+      "description": "End-to-end real-estate prospecting pipeline: CRS export -> IDI skip-trace request -> classified, deduped, CRM-ready imports for HubSpot and the Enzo dialer, orchestrated over the shared Prospecting Lists Google Drive folders.",
+      "version": "0.2.0"
+    }
+  ]
+}

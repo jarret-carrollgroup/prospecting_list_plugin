@@ -1,0 +1,7 @@
+{
+  "name": "prospecting-pipeline",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "The Carroll Group prospecting pipeline — Node ES-module scripts (no dependencies)."
+}
